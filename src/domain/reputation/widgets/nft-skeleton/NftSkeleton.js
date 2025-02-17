@@ -16,7 +16,7 @@
 
 import { skeleton } from '@/constants/config';
 
-export default function Skeleton() {
+export default function NftSkeleton() {
   return (
     <div className="flex py-6">
       <div className={`mr-4 h-[120px] rounded-full ${skeleton} !w-[120px]`} />
