@@ -17,18 +17,21 @@
 import clsx from 'clsx';
 
 import { OPagination } from '@/components/Pagination';
+import { isInteger } from '@/utils';
 
 import CourseItem from './CourseItem';
 
-function CourseListView({ className, data = [], total = 0 }) {
+function CourseListView({ className, data = [], total, source }) {
   return (
     <>
       <div
-        className={clsx('mb-9 mt-6 grid gap-5 md:grid-cols-3', className)}
+        className={clsx('grid', className)}
       >
-        {data.map(item => <CourseItem data={item} key={`course-${item.base.course_series_id}`} />)}
+        {data.map(item => (
+          <CourseItem key={`course-${item.base.course_series_id}`} data={item} from={source} />
+        ))}
       </div>
-      <OPagination total={total} />
+      {isInteger(total) && <OPagination total={total} />}
     </>
   );
 }
