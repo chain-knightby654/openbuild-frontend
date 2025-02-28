@@ -14,4 +14,4 @@
  * limitations under the License.
  */
 
-export { default } from './LessonDetailPage';
+export { default } from './LessonDetail';
