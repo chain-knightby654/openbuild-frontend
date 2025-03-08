@@ -20,7 +20,7 @@ import { OPagination } from '@/components/Pagination';
 
 import BountyItem from './BountyItem';
 
-function BountyList({
+function BountyListView({
   className,
   data = [],
   total = 0,
@@ -42,4 +42,4 @@ function BountyList({
   );
 }
 
-export default BountyList;
+export default BountyListView;
