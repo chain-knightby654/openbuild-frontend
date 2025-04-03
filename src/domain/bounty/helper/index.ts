@@ -14,13 +14,10 @@
  * limitations under the License.
  */
 
+import { BSC_MAINNET_CHAIN_ID, BSC_TESTNET_CHAIN_ID, ARBITRUM_GOERLI_CHAIN_ID } from '@/constants/chain';
 import { isInteger } from '@/utils';
 
 import type { Address, Chain } from '@wagmi/core';
-
-const BSC_MAINNET_CHAIN_ID = 56;
-const BSC_TESTNET_CHAIN_ID = 97;
-const ARBITRUM_GOERLI_CHAIN_ID = 421613;
 
 const contractAddressMap: Record<number, Address> = {
   [BSC_MAINNET_CHAIN_ID]: '0x495e20d29c43753dd3b9587e14cb436e1ed1fbb2',
